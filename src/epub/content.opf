@@ -49,7 +49,7 @@
 		<meta id="collection-2" property="belongs-to-collection">The BBC’s 100 Greatest British Novels (2015)</meta>
 		<meta property="collection-type" refines="#collection-2">set</meta>
 		<meta property="group-position" refines="#collection-2">83</meta>
-		<dc:abstract>The affections of a young widow are at play while rival clerical factions contend for control over church matters in the cathedral city of Barchester.</dc:abstract>
+		<meta property="schema:abstract">The affections of a young widow are at play while rival clerical factions contend for control over church matters in the cathedral city of Barchester.</meta>
 		<dc:description>
 			&lt;p&gt;&lt;i&gt;Barchester Towers&lt;/i&gt;, published in 1857, is the sequel to &lt;a href="https://standardebooks.org/ebooks/anthony-trollope"&gt;Trollope’s&lt;/a&gt; &lt;a href="https://standardebooks.org/ebooks/anthony-trollope/the-warden"&gt;&lt;i&gt;The Warden&lt;/i&gt;&lt;/a&gt; and continues the story of the clerical doings in the fictional cathedral town of Barchester.&lt;/p&gt;
 			&lt;p&gt;As this novel opens, the old Bishop of Barchester lies dying, and there is considerable doubt as to who will replace him. The Bishop’s son &lt;abbr&gt;Dr.&lt;/abbr&gt; Grantly, the Archdeacon, has high hopes of succeeding him, but these hopes are dashed and a new Bishop, &lt;abbr&gt;Dr.&lt;/abbr&gt; Proudie, is appointed. Along with &lt;abbr&gt;Dr.&lt;/abbr&gt; Proudie comes his domineering wife and their ambitious chaplain the Reverend &lt;abbr&gt;Mr.&lt;/abbr&gt; Slope.&lt;/p&gt;
